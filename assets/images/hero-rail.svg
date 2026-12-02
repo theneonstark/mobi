@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 760" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1324"/>
+      <stop offset="55%" stop-color="#152238"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="canopy" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="trainL" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="50%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="trainR" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="45%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0b1120"/>
+    </linearGradient>
+    <radialGradient id="lampGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#f59e0b" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="headlight" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.9"/>
+      <stop offset="35%" stop-color="#f59e0b" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1600" height="760" fill="url(#sky)"/>
+
+  <!-- Station Canopy Roof & Arched Trusses -->
+  <path d="M0,0 L1600,0 L1600,190 Q1200,90 800,250 Q400,90 0,190 Z" fill="url(#canopy)" opacity="0.88"/>
+  <g stroke="#334155" stroke-width="2.5" fill="none" opacity="0.55">
+    <path d="M0,210 Q400,60 800,260 Q1200,60 1600,210"/>
+    <path d="M80,225 Q440,100 800,275 Q1160,100 1520,225"/>
+    <path d="M180,245 Q490,145 800,290 Q1110,145 1420,245"/>
+    <line x1="260" y1="0" x2="770" y2="340"/>
+    <line x1="540" y1="0" x2="790" y2="340"/>
+    <line x1="1060" y1="0" x2="810" y2="340"/>
+    <line x1="1340" y1="0" x2="830" y2="340"/>
+  </g>
+
+  <!-- Platform Floor & Columns -->
+  <polygon points="0,760 540,400 1060,400 1600,760" fill="#0f172a"/>
+  <polygon points="0,680 420,390 480,390 120,760 0,760" fill="#1e293b" opacity="0.85"/>
+  <polygon points="1600,680 1180,390 1120,390 1480,760 1600,760" fill="#1e293b" opacity="0.85"/>
+
+  <!-- Station Pillars Left & Right -->
+  <g fill="#263349" stroke="#3b4d6b" stroke-width="1.5">
+    <rect x="115" y="135" width="38" height="580"/>
+    <rect x="275" y="190" width="28" height="440"/>
+    <rect x="405" y="235" width="20" height="320"/>
+    <rect x="1445" y="135" width="38" height="580"/>
+    <rect x="1295" y="190" width="28" height="440"/>
+    <rect x="1175" y="235" width="20" height="320"/>
+  </g>
+
+  <!-- Warm Platform Lamps -->
+  <circle cx="134" cy="195" r="78" fill="url(#lampGlow)"/>
+  <circle cx="289" cy="235" r="56" fill="url(#lampGlow)"/>
+  <circle cx="1464" cy="195" r="78" fill="url(#lampGlow)"/>
+  <circle cx="1309" cy="235" r="56" fill="url(#lampGlow)"/>
+  <circle cx="800" cy="285" r="95" fill="url(#lampGlow)"/>
+
+  <!-- Rail Tracks Perspective -->
+  <g stroke="#475569" stroke-width="3">
+    <line x1="250" y1="760" x2="725" y2="395"/>
+    <line x1="600" y1="760" x2="770" y2="395"/>
+    <line x1="960" y1="760" x2="825" y2="395"/>
+    <line x1="1330" y1="760" x2="875" y2="395"/>
+  </g>
+  <g stroke="#334155" stroke-width="2" opacity="0.65">
+    <line x1="340" y1="700" x2="640" y2="700"/>
+    <line x1="415" y1="640" x2="670" y2="640"/>
+    <line x1="485" y1="585" x2="695" y2="585"/>
+    <line x1="545" y1="540" x2="715" y2="540"/>
+    <line x1="940" y1="700" x2="1245" y2="700"/>
+    <line x1="910" y1="640" x2="1175" y2="640"/>
+    <line x1="890" y1="585" x2="1115" y2="585"/>
+    <line x1="875" y1="540" x2="1065" y2="540"/>
+  </g>
+
+  <!-- Left Express Train Silhouette -->
+  <g>
+    <polygon points="440,360 725,372 745,595 415,690" fill="url(#trainL)" stroke="#475569" stroke-width="2"/>
+    <polygon points="440,360 545,335 745,355 725,372" fill="#334155"/>
+    <!-- Front Window & Headlight -->
+    <rect x="462" y="395" width="96" height="58" rx="6" fill="#0b1220" stroke="#64748b" stroke-width="2"/>
+    <rect x="578" y="400" width="96" height="55" rx="6" fill="#0b1220" stroke="#64748b" stroke-width="2"/>
+    <!-- Amber Livery Stripe -->
+    <polygon points="432,505 732,492 735,510 430,524" fill="#d97706" opacity="0.85"/>
+    <!-- Glowing Headlamps -->
+    <circle cx="515" cy="575" r="46" fill="url(#headlight)"/>
+    <circle cx="515" cy="575" r="8" fill="#fef3c7"/>
+    <circle cx="645" cy="566" r="46" fill="url(#headlight)"/>
+    <circle cx="645" cy="566" r="8" fill="#fef3c7"/>
+  </g>
+
+  <!-- Right Sleek Vande Bharat / Express Train Silhouette -->
+  <g>
+    <polygon points="865,370 1165,335 1235,695 855,590" fill="url(#trainR)" stroke="#475569" stroke-width="2"/>
+    <path d="M865,370 Q1010,300 1165,335 L1145,425 L872,438 Z" fill="#334155"/>
+    <!-- Aerodynamic Windshield -->
+    <polygon points="915,375 1110,365 1135,442 900,446" fill="#090f1c" stroke="#64748b" stroke-width="2"/>
+    <!-- Blue/Amber Nose Accent -->
+    <polygon points="865,492 1185,480 1192,498 862,510" fill="#f59e0b" opacity="0.88"/>
+    <polygon points="862,512 1192,500 1196,512 861,524" fill="#0ea5e9" opacity="0.65"/>
+    <!-- Headlights -->
+    <circle cx="945" cy="555" r="50" fill="url(#headlight)"/>
+    <ellipse cx="945" cy="555" rx="14" ry="7" fill="#fef3c7"/>
+    <circle cx="1105" cy="555" r="50" fill="url(#headlight)"/>
+    <ellipse cx="1105" cy="555" rx="14" ry="7" fill="#fef3c7"/>
+  </g>
+</svg>

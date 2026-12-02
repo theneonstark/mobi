@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Pehunt 24/7 B2B Agent Helpdesk</title>
+  <meta name="description" content="Reach Pehunt's 24/7 regional language travel agent helpdesk in Hindi, English, Gujarati, Marathi, Bengali, and southern regional languages.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f172a'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23f59e0b' font-family='system-ui,sans-serif' font-weight='800' font-size='34'%3EP%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/data.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-logo" href="index.html">
+        <span class="site-logo-badge" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5Z"/></svg>
+        </span>
+        <span><span class="brand-dark">Pe</span><span class="brand-orange">hunt</span></span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+          <span>Menu</span>
+        </button>
+
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="xml-api.html">XML/API</a></li>
+          <li><a href="contact.html" aria-current="page">Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn-outline-light" data-open-login>Login</button>
+        <button type="button" class="btn btn-amber" data-open-register>Sign Up</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="subpage-banner">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Contact Us</span>
+        </nav>
+        <h1 id="main-content" tabindex="-1">24/7 Regional Agent Helpdesk</h1>
+        <p>Dedicated on-ground travel operations support in Hindi, English, Gujarati, Marathi, Bengali, and southern regional languages.</p>
+      </div>
+    </section>
+
+    <section class="page-section">
+      <div class="container form-row-2" style="align-items:start;">
+        <div class="info-panel">
+          <h2 style="margin-block-end:1rem;">Contact Partner Operations Desk</h2>
+          <form id="contact-form" class="form-grid" novalidate>
+            <div class="field">
+              <label for="ct-name">Full Name / Agency Name <span aria-hidden="true">*</span></label>
+              <input type="text" id="ct-name" name="name" required autocomplete="name" data-error="ct-name-err">
+              <div id="ct-name-err" class="error-msg"><span role="img" aria-label="Error">⚠</span> Enter your name or agency name.</div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="field">
+                <label for="ct-email">Agency Email <span aria-hidden="true">*</span></label>
+                <span id="ct-email-hint" class="hint">Format: desk@agency.in</span>
+                <input type="email" id="ct-email" name="email" required autocomplete="email" autocorrect="off" autocapitalize="none" spellcheck="false" aria-describedby="ct-email-hint" data-error="ct-email-err">
+                <div id="ct-email-err" class="error-msg"><span role="img" aria-label="Error">⚠</span> Enter a valid email address.</div>
+              </div>
+              <div class="field">
+                <label for="ct-lang">Preferred Support Language</label>
+                <select id="ct-lang" name="language">
+                  <option value="English">English</option>
+                  <option value="Hindi">Hindi</option>
+                  <option value="Gujarati">Gujarati</option>
+                  <option value="Marathi">Marathi</option>
+                  <option value="Bengali">Bengali</option>
+                  <option value="Southern Regional Desk">Tamil / Telugu / Kannada / Malayalam</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="ct-msg">How can we assist your agency? <span aria-hidden="true">*</span></label>
+              <textarea id="ct-msg" name="message" required minlength="10" data-error="ct-msg-err"></textarea>
+              <div id="ct-msg-err" class="error-msg"><span role="img" aria-label="Error">⚠</span> Write at least 10 characters describing your query.</div>
+            </div>
+
+            <button type="submit" class="btn btn-amber" style="inline-size:fit-content;">Send Priority Ticket</button>
+          </form>
+
+          <div id="contact-status" class="info-panel" role="status" hidden style="margin-block-start:1rem; background:var(--color-success-soft); border-color:var(--color-success);"></div>
+        </div>
+
+        <aside class="stack-md">
+          <div class="info-panel stack-sm">
+            <h2>Corporate Office</h2>
+            <p class="muted" style="font-size:var(--text-sm);">
+              <strong>Pehunt Solution (OPC) Private Limited</strong><br>
+              H-73, G.05, Sector-63, Noida,<br>
+              Gautam Buddha Nagar, Uttar Pradesh, 201301, India
+            </p>
+            <p class="muted" style="font-size:var(--text-sm);">
+              <strong>Support Email:</strong> support@pehunt.in<br>
+              <strong>XML/API Desk:</strong> api@pehunt.in<br>
+              <strong>Operations:</strong> 24/7 Priority Agent Helpdesk
+            </p>
+          </div>
+          <div class="cta-banner" style="text-align:start; padding:1.75rem;">
+            <span class="cta-pill">ZERO SUBSCRIPTION FEE</span>
+            <h2 style="font-size:1.35rem;">Need Instant Partner Onboarding?</h2>
+            <p style="margin-inline:0; margin-block-end:1.1rem;">Verify your travel agency in under 3 minutes and start booking with SmartPay B2B Wallet.</p>
+            <button type="button" class="btn btn-amber" data-open-register>REGISTER AGENCY (FREE)</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="site-logo site-logo--light" href="index.html">
+            <span class="site-logo-badge" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5Z"/></svg>
+            </span>
+            <span><span class="brand-dark">Pe</span><span class="brand-orange">hunt</span></span>
+          </a>
+          <p class="footer-about">India's Premier B2B Travel &amp; Rail Booking Network. Equipping travel agents, advisors, and corporate tour operators with instant confirmations, direct domestic rates, 100% GST input tax credit, and 24/7 dedicated localized assistance.</p>
+        </div>
+        <div>
+          <h2 class="footer-heading">Quick Links</h2>
+          <ul class="footer-links-cols">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="policies.html#faqs">FAQs</a></li>
+            <li><a href="policies.html#careers">Careers</a></li>
+            <li><a href="policies.html#cancellations">Cards &amp; Refunds</a></li>
+            <li><a href="policies.html#privacy">Privacy Policy</a></li>
+            <li><a href="policies.html#terms">Terms &amp; Conditions</a></li>
+            <li><a href="policies.html#refunds">Refund Policy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer-heading">Get Market Rates &amp; Updates</h2>
+          <p class="newsletter-box-desc">Join 30,000+ travel specialists receiving exclusive net deals, seasonal incentives, and destination insights.</p>
+          <form class="footer-subscribe-form" novalidate>
+            <label for="footer-email" class="visually-hidden">Enter your email id</label>
+            <div class="footer-subscribe-row">
+              <input type="email" id="footer-email" name="email" placeholder="Enter your email id" required autocomplete="email" autocorrect="off" autocapitalize="none" spellcheck="false" data-error="footer-email-err">
+              <button type="submit" class="btn btn-amber">SUBSCRIBE NOW</button>
+            </div>
+            <div id="footer-email-err" class="error-msg" style="color:#fca5a5;"><span role="img" aria-label="Error">⚠</span> Enter a valid agency email address.</div>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Pehunt (Pehunt Solution OPC Private Limited). All rights reserved.</span>
+        <span>H-73, G.05, Sector-63, Noida, UP 201301</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
